@@ -1,0 +1,72 @@
+** Drc report for SkyLine.kicad_pcb **
+** Created on 2026-11-27T11:03:05 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 18 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the footprint library 'lcsc-flight'
+    Local override; warning
+    @(120.5000 mm, 114.7300 mm): Footprint X1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'lcsc-flight'
+    Local override; warning
+    @(117.0000 mm, 123.9275 mm): Footprint USB1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'skyline'
+    Local override; warning
+    @(104.5000 mm, 116.5000 mm): Footprint U2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'FPV'
+    Local override; warning
+    @(123.8050 mm, 103.1800 mm): Footprint U6
+[lib_footprint_mismatch]: Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(99.9200 mm, 107.1400 mm): Footprint R5
+[lib_footprint_mismatch]: Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(124.0875 mm, 108.6600 mm): Footprint R26
+[lib_footprint_mismatch]: Footprint 'L_Changjiang_FNR5040S' does not match copy in library 'Inductor_SMD'
+    Local override; warning
+    @(102.3500 mm, 97.5600 mm): Footprint L2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'lcsc'
+    Local override; warning
+    @(97.7500 mm, 110.2600 mm): Footprint U7
+[lib_footprint_issues]: The current configuration does not include the footprint library 'skyline'
+    Local override; warning
+    @(117.0000 mm, 94.1100 mm): Footprint U4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'lcsc-flight'
+    Local override; warning
+    @(105.7200 mm, 101.5100 mm): Footprint U3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'lcsc'
+    Local override; warning
+    @(109.1800 mm, 94.1100 mm): Footprint U12
+[lib_footprint_issues]: The current configuration does not include the footprint library 'lcsc'
+    Local override; warning
+    @(102.7000 mm, 120.5600 mm): Footprint U1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'lcsc-flight'
+    Local override; warning
+    @(102.6000 mm, 104.8600 mm): Footprint X2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'lcsc'
+    Local override; warning
+    @(98.4500 mm, 105.0600 mm): Footprint U8
+[lib_footprint_issues]: The current configuration does not include the footprint library 'lcsc-flight'
+    Local override; warning
+    @(106.5000 mm, 123.1900 mm): Footprint SW2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'lcsc-flight'
+    Local override; warning
+    @(101.2700 mm, 123.1900 mm): Footprint SW1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'lcsc-flight'
+    Local override; warning
+    @(108.5893 mm, 115.0064 mm): Footprint L3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'J8_SWD'
+    Local override; warning
+    @(114.8000 mm, 112.7800 mm): Footprint J10
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
