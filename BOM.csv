@@ -1,62 +1,62 @@
-Item,Designator,Footprint / description,Supplier part #,Qty per board,Unit price (USD),Line total (USD),Notes
-100nF,"C1,C2,C3,C4,C9,C34,C45,C46,C47,C48,C49,C50,C51,C52,C53,C54,C55,C60,C63,C64,C65,C68,C70",C_0402_1005Metric,C1525,23,0.0029,,Included in the LCSC order below
-1uF,"C5,C6,C12,C35,C56,C57,C58,C59,C69",C_0402_1005Metric,C52923,9,0.0047,,Included in the LCSC order below
-220nF 50V,"C7,C33",C_0603_1608Metric,C64705,2,0.0086,,Included in the LCSC order below
-10uF 50V,"C8,C32,C67",C_1206_3216Metric,C13585,3,0.1105,,Included in the LCSC order below
-22uF,"C10,C66",C_0805_2012Metric,C45783,2,0.0898,,Included in the LCSC order below
-18pF,"C13,C14",C_0402_1005Metric,C1549,2,0.0017,,Included in the LCSC order below
-6.8pF,"C15,C16",C_0402_1005Metric,C1576,2,0.0023,,Included in the LCSC order below
-22uF 25V,"C37,C38",C_0805_2012Metric,C45783,2,0.0898,,Included in the LCSC order below
-2.2uF,"C39,C40",C_0402_1005Metric,C12530,2,0.0050,,Included in the LCSC order below
-10uF,"C41,C42,C43,C44",C_0603_1608Metric,C19702,4,0.0112,,Included in the LCSC order below
-0.1uF,C61,C_0402_1005Metric,C1525,1,0.0029,,Included in the LCSC order below
-100uF,C62,C_1206_3216Metric,C15008,1,0.0924,,Included in the LCSC order below
-BLUE,D2,LED_0603_1608Metric,C965807,1,0.0041,,Included in the LCSC order below
-SMAJ26A,D3,D_SMA,C260403,1,0.0657,,Included in the LCSC order below
-B5819W,D4,D_SOD-123,C8598,1,0.0239,,Included in the LCSC order below
-ESC,J1,JST_SH_SM08B-SRSS-TB_1x08-1MP_P1.00mm_Horizontal,C160407,1,0.3144,,Included in the LCSC order below
-RX,J2,JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,C160404,1,0.2167,,Included in the LCSC order below
-GPS,J3,JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal,C160405,1,0.9021,,Included in the LCSC order below
-VTX,J4,JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal,C136657,1,0.3120,,Included in the LCSC order below
-CAM,J5,JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal,C160403,1,0.1978,,Included in the LCSC order below
-LED,J6,JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal,C160403,1,0.1978,,Included in the LCSC order below
-BUZZER,J7,JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,C160402,1,0.1225,,Included in the LCSC order below
-UART6,J9,JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,C160404,1,0.2167,,Included in the LCSC order below
-SWD,J10,PinHeader_1x05_P1.27mm_Vertical_SMD_Pin1Left,,1,0.00,,Included in the LCSC order below
-8.2uH,L1,L_Changjiang_FNR5040S,C167966,1,0.1497,,Included in the LCSC order below
-10uH,L2,L_Changjiang_FNR5040S,C167967,1,0.0933,,Included in the LCSC order below
-FCM1608KF-601T03,L3,L0603,C141723,1,0.0109,,Included in the LCSC order below
-AO3400A,Q1,SOT-23,C20917,1,0.0786,,Included in the LCSC order below
-5.1K,"R1,R2",R_0402_1005Metric,C25905,2,0.0008,,Included in the LCSC order below
-100k,"R3,R5,R17,R18,R27",R_0402_1005Metric,C25741,5,0.0009,,Included in the LCSC order below
-24.9k,R4,R_0402_1005Metric,C25874,1,0.0013,,Included in the LCSC order below
-11K,R19,R_0402_1005Metric,C25749,1,0.0022,,Included in the LCSC order below
-10K,"R20,R21,R22,R23,R26,R28,R35",R_0402_1005Metric,C25744,7,0.0009,,Included in the LCSC order below
-75R,"R24,R25",R_0402_1005Metric,C25133,2,0.0012,,Included in the LCSC order below
-1K,"R29,R30,R31",R_0402_1005Metric,C11702,3,0.0011,,Included in the LCSC order below
-100K,R32,R_0402_1005Metric,C25741,1,0.0009,,Included in the LCSC order below
-4.7K,"R33,R34",R_0402_1005Metric,C25900,2,0.0016,,Included in the LCSC order below
-TS-1088-AR02016,"SW1,SW2",SW-SMD_L3.9-W3.0-P4.45,C720477,2,0.0509,,Included in the LCSC order below
-LP5907MFX-3.3/NOPB,U1,SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR,C80670,1,0.1648,,Included in the LCSC order below
-ICM-42688-P,U2,LGA-14_L3.0-W2.5-P0.50-TL,C1850418,1,26.9790,,Included in the LCSC order below
-BMP580,U3,LGA-10_L2.0-W2.0-P0.50-TL_BMP580,C22391138,1,1.2144,,Included in the LCSC order below
-W25Q128JVPIQTR,U4,WSON-8_L6.0-W5.0-P1.27-BL-EP,C190862,1,3.2703,,Included in the LCSC order below
-STM32F405RGTx,U5,LQFP-64_10x10mm_P0.5mm,C15742,1,6.6017,,Included in the LCSC order below
-AT7456E,U6,TSSOP-28_L9.7-W4.4-P0.65-LS6.4-BL-EP-2,C82351,1,3.4312,,Included in the LCSC order below
-LMR33630ADDA,"U7,U12",ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP-1,C2866787,2,1.0284,,Included in the LCSC order below
-AP2112K-3.3TRG1,U8,SOT-25-5_L2.9-W1.6-P0.95-LS2.8-BL,C51118,1,0.1685,,Included in the LCSC order below
-TYPE-C 16PIN 2MD,USB1,USB-C-SMD_TYPE-C-16PIN-2MD-073,C2765186,1,0.0731,,Included in the LCSC order below
-Q13FC1350000400,X1,FC-135R_L3.2-W1.5,C32346,1,0.1507,,Included in the LCSC order below
-X322525MOB4SI,X2,CRYSTAL-SMD_4P-L3.2-W2.5-BL,C9006,1,0.0910,,Included in the LCSC order below
-27MHz,X3,Crystal_SMD_3225-4Pin_3.2x2.5mm,C70595,1,0.1004,,Included in the LCSC order below
-LCSC order WM2611280255: all board components,,Parts for the SkyLine board (hand assembly),LCSC,,,72.28,Merchandise total
-LCSC merchandise discount,,,LCSC,,,-1.23,
-LCSC shipping,,"Singapore Post to Lagos, Nigeria",LCSC,,,21.70,
-PCB fabrication,,"5 pcs, 4-layer, 1.6 mm, black, HASL",JLCPCB,,,16.00,"Bare boards, no assembly"
-JLCPCB coupon,,,JLCPCB,,,-10.00,
-JLCPCB shipping,,"Estimated, to Lagos, Nigeria",JLCPCB,,,41.38,
-Radio transmitter,,RadioMaster Pocket,AliExpress,,,57.79,
-Radio transmitter shipping,,"To Lagos, Nigeria",AliExpress,,,17.94,
-Frame kit,,5-inch frame kit (Five33 Lite version),AliExpress,,,62.53,Free shipping
-FPV camera,,Analog mini FPV camera,AliExpress,,,8.54,Free shipping
-Total,,,,,,286.93,Full cost including shipping (Nigerian customs/VAT not included)
+Item,Designator,Footprint / description,Supplier part #,Qty per board,Unit price (USD),Line total (USD),Notes,Link
+100nF,"C1,C2,C3,C4,C9,C34,C45,C46,C47,C48,C49,C50,C51,C52,C53,C54,C55,C60,C63,C64,C65,C68,C70",C_0402_1005Metric,C1525,23,0.0029,,Included in the LCSC order below,
+1uF,"C5,C6,C12,C35,C56,C57,C58,C59,C69",C_0402_1005Metric,C52923,9,0.0047,,Included in the LCSC order below,
+220nF 50V,"C7,C33",C_0603_1608Metric,C64705,2,0.0086,,Included in the LCSC order below,
+10uF 50V,"C8,C32,C67",C_1206_3216Metric,C13585,3,0.1105,,Included in the LCSC order below,
+22uF,"C10,C66",C_0805_2012Metric,C45783,2,0.0898,,Included in the LCSC order below,
+18pF,"C13,C14",C_0402_1005Metric,C1549,2,0.0017,,Included in the LCSC order below,
+6.8pF,"C15,C16",C_0402_1005Metric,C1576,2,0.0023,,Included in the LCSC order below,
+22uF 25V,"C37,C38",C_0805_2012Metric,C45783,2,0.0898,,Included in the LCSC order below,
+2.2uF,"C39,C40",C_0402_1005Metric,C12530,2,0.0050,,Included in the LCSC order below,
+10uF,"C41,C42,C43,C44",C_0603_1608Metric,C19702,4,0.0112,,Included in the LCSC order below,
+0.1uF,C61,C_0402_1005Metric,C1525,1,0.0029,,Included in the LCSC order below,
+100uF,C62,C_1206_3216Metric,C15008,1,0.0924,,Included in the LCSC order below,
+BLUE,D2,LED_0603_1608Metric,C965807,1,0.0041,,Included in the LCSC order below,
+SMAJ26A,D3,D_SMA,C260403,1,0.0657,,Included in the LCSC order below,
+B5819W,D4,D_SOD-123,C8598,1,0.0239,,Included in the LCSC order below,
+ESC,J1,JST_SH_SM08B-SRSS-TB_1x08-1MP_P1.00mm_Horizontal,C160407,1,0.3144,,Included in the LCSC order below,
+RX,J2,JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,C160404,1,0.2167,,Included in the LCSC order below,
+GPS,J3,JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal,C160405,1,0.9021,,Included in the LCSC order below,
+VTX,J4,JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal,C136657,1,0.3120,,Included in the LCSC order below,
+CAM,J5,JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal,C160403,1,0.1978,,Included in the LCSC order below,
+LED,J6,JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal,C160403,1,0.1978,,Included in the LCSC order below,
+BUZZER,J7,JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,C160402,1,0.1225,,Included in the LCSC order below,
+UART6,J9,JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,C160404,1,0.2167,,Included in the LCSC order below,
+SWD,J10,PinHeader_1x05_P1.27mm_Vertical_SMD_Pin1Left,,1,0.00,,"Not assembled: optional SWD header, hand-solder if needed",
+8.2uH,L1,L_Changjiang_FNR5040S,C167966,1,0.1497,,Included in the LCSC order below,
+10uH,L2,L_Changjiang_FNR5040S,C167967,1,0.0933,,Included in the LCSC order below,
+FCM1608KF-601T03,L3,L0603,C141723,1,0.0109,,Included in the LCSC order below,
+AO3400A,Q1,SOT-23,C20917,1,0.0786,,Included in the LCSC order below,
+5.1K,"R1,R2",R_0402_1005Metric,C25905,2,0.0008,,Included in the LCSC order below,
+100k,"R3,R5,R17,R18,R27",R_0402_1005Metric,C25741,5,0.0009,,Included in the LCSC order below,
+24.9k,R4,R_0402_1005Metric,C25874,1,0.0013,,Included in the LCSC order below,
+11K,R19,R_0402_1005Metric,C25749,1,0.0022,,Included in the LCSC order below,
+10K,"R20,R21,R22,R23,R26,R28,R35",R_0402_1005Metric,C25744,7,0.0009,,Included in the LCSC order below,
+75R,"R24,R25",R_0402_1005Metric,C25133,2,0.0012,,Included in the LCSC order below,
+1K,"R29,R30,R31",R_0402_1005Metric,C11702,3,0.0011,,Included in the LCSC order below,
+100K,R32,R_0402_1005Metric,C25741,1,0.0009,,Included in the LCSC order below,
+4.7K,"R33,R34",R_0402_1005Metric,C25900,2,0.0016,,Included in the LCSC order below,
+TS-1088-AR02016,"SW1,SW2",SW-SMD_L3.9-W3.0-P4.45,C720477,2,0.0509,,Included in the LCSC order below,
+LP5907MFX-3.3/NOPB,U1,SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR,C80670,1,0.1648,,Included in the LCSC order below,
+ICM-42688-P,U2,LGA-14_L3.0-W2.5-P0.50-TL,C1850418,1,26.9790,,Included in the LCSC order below,
+BMP580,U3,LGA-10_L2.0-W2.0-P0.50-TL_BMP580,C22391138,1,1.2144,,Included in the LCSC order below,
+W25Q128JVPIQTR,U4,WSON-8_L6.0-W5.0-P1.27-BL-EP,C190862,1,3.2703,,Included in the LCSC order below,
+STM32F405RGTx,U5,LQFP-64_10x10mm_P0.5mm,C15742,1,6.6017,,Included in the LCSC order below,
+AT7456E,U6,TSSOP-28_L9.7-W4.4-P0.65-LS6.4-BL-EP-2,C82351,1,3.4312,,Included in the LCSC order below,
+LMR33630ADDA,"U7,U12",ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP-1,C2866787,2,1.0284,,Included in the LCSC order below,
+AP2112K-3.3TRG1,U8,SOT-25-5_L2.9-W1.6-P0.95-LS2.8-BL,C51118,1,0.1685,,Included in the LCSC order below,
+TYPE-C 16PIN 2MD,USB1,USB-C-SMD_TYPE-C-16PIN-2MD-073,C2765186,1,0.0731,,Included in the LCSC order below,
+Q13FC1350000400,X1,FC-135R_L3.2-W1.5,C32346,1,0.1507,,Included in the LCSC order below,
+X322525MOB4SI,X2,CRYSTAL-SMD_4P-L3.2-W2.5-BL,C9006,1,0.0910,,Included in the LCSC order below,
+27MHz,X3,Crystal_SMD_3225-4Pin_3.2x2.5mm,C70595,1,0.1004,,Included in the LCSC order below,
+LCSC order WM2611280255: all board components,,Parts for the SkyLine board (hand assembly),LCSC,,,72.28,Merchandise total,https://www.lcsc.com/personalCenter/order/detail?id=D46C3B8484F70DE8CA7BAC50098727F2
+LCSC merchandise discount,,,LCSC,,,-1.23,,
+LCSC shipping,,"Singapore Post to Lagos, Nigeria",LCSC,,,21.70,,
+PCB fabrication,,"5 pcs, 4-layer, 1.6 mm, black, HASL",JLCPCB,,,16.00,"Bare boards, no assembly",
+JLCPCB coupon,,,JLCPCB,,,-10.00,,
+JLCPCB shipping,,"Estimated, to Lagos, Nigeria",JLCPCB,,,41.38,,
+Radio transmitter,,RadioMaster Pocket,AliExpress,,,57.79,,https://www.aliexpress.com/item/1005012346760320.html
+Radio transmitter shipping,,"To Lagos, Nigeria",AliExpress,,,17.94,,
+Frame kit,,5-inch frame kit (Five33 Lite version),AliExpress,,,62.53,Free shipping,https://www.aliexpress.com/item/1005012166504829.html
+FPV camera + VTX + phone receiver,,EWRF UVC OTG receiver + 5.8G 1000mW VTX + 1000TVL camera,AliExpress,,,28.12,Free shipping,https://www.aliexpress.com/item/1005006131996059.html
+Total,,,,,,306.51,Full cost including shipping (Nigerian customs/VAT not included),
