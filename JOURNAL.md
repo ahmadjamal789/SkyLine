@@ -11,6 +11,7 @@ I'm building **SkyLine**, my own flight controller for a 5-inch FPV freestyle qu
 
 > Save it as `images/j1_inspiration.jpg` and replace this box with `![a commercial F405 flight controller or your quad, the thing you're building your own version of](images/j1_inspiration.jpg)`
 
+###November 16, 2026:
 ### Why build my own FC?
 
 I wanted to know what is really inside the little board that keeps a drone in the air. I started by learning what a flight controller does: it reads the gyro thousands of times a second, runs PID loops, takes stick commands from the receiver, and tells four ESCs how fast to spin the motors. Then I asked myself which of those parts I could design.
@@ -22,7 +23,7 @@ Two early decisions:
 
 > **[Add image: a block diagram you sketched: battery, ESC, FC, receiver, GPS, VTX, camera]**
 > Save it as `images/j1_block_diagram.jpg` and replace this box with `![a block diagram you sketched: battery, ESC, FC, receiver, GPS, VTX, camera](images/j1_block_diagram.jpg)`
-
+###November 17, 2026:
 ### The parts list I came up with
 
 I split the board into blocks and picked one chip for each job. Every part had to be on **LCSC**, so JLCPCB can assemble it.
@@ -42,7 +43,7 @@ I split the board into blocks and picked one chip for each job. Every part had t
 
 <img width="1337" height="690" alt="Screenshot from 2026-11-24 08-34-56" src="https://github.com/user-attachments/assets/de65efb9-d096-4c33-9e96-79841227f03f" />
 
-
+###November 18, 2026:
 ### How I actually searched
 
 For each block I did the same three steps:
@@ -54,7 +55,7 @@ For each block I did the same three steps:
 <img width="1337" height="690" alt="Screenshot from 2026-11-24 08-34-56" src="https://github.com/user-attachments/assets/f02749ea-06b0-47a9-9b3e-2c74e162d120" />
 
 > Save it as `images/j1_lcsc_icm42688.png` and replace this box with `![the LCSC page of the ICM-42688-P showing stock and the C-number](images/j1_lcsc_icm42688.png)`
-
+###November 19, 2026:
 ### Decisions that took the longest
 
 **Barometer: BMP580 vs BMP280.** Both were in stock. The BMP280 is older and on tons of boards. The BMP580 is newer, more precise and lower noise, and the price difference was tiny. I went with the **BMP580**.
@@ -63,7 +64,7 @@ For each block I did the same three steps:
 
 <img width="1366" height="728" alt="image" src="https://github.com/user-attachments/assets/3f6309a8-f4a1-4d3c-80f7-48af12d803f4" />
 
-
+###November 20, 2026:
 ### Getting the parts into KiCad
 
 Finding a part is only half the job. KiCad needs three things for each one: a **symbol** (for the schematic), a **footprint** (the copper pads on the PCB) and a **3D model** (to check fit). I used the `easyeda2kicad` tool, which downloads all three straight from an LCSC number.
@@ -89,7 +90,7 @@ It didn't all go smoothly:
 - I used an AI assistant (Claude) to explain things I didn't understand, like how PID tuning and the OSD chip work, and to sanity-check my choices. The choices themselves are mine.
 
 ---
-
+###November 22, 2026:
 ## Journal 2: Finishing the schematic
 
 The SkyLine schematic is finished: 108 parts on one A2 sheet, a clean electrical rules check, and a footprint on every component. Getting there took two rounds: drawing everything, then a review that found mistakes serious enough to destroy the board on first power-up.
@@ -118,7 +119,7 @@ Before going near a PCB, I ran KiCad's **ERC** (Electrical Rules Check) and had 
 | Values typed as `1mF` instead of `1uF` | Wrong parts in the BOM | Fixed every value |
 
 <img width="687" height="467" alt="Screenshot from 2026-11-27 10-47-51" src="https://github.com/user-attachments/assets/8f2addf7-68c4-4a39-b94a-63059c32e2ea" />
-
+###November 23, 2026:
 ### The big redesign: 2S charger → 3S–6S
 
 My first version had a **BQ25883** charger to charge a 2S battery over USB. During the review I realised that doesn't fit a freestyle quad: the chip only handles 2S, USB can't charge a 6S pack in reasonable time, and LiPos need balance charging anyway. So I took it out and switched the whole board to **3S–6S**:
@@ -207,7 +208,7 @@ After spending quite some time on the PCB design for SkyLine, it was finally tim
 So far, most of our work had been designing the flight controller, selecting components, connecting them in the schematic and arranging everything on the PCB. But a flight controller is more than a board with components soldered onto it. It also needs software that tells those components what to do and how to talk to each other. That is where the firmware comes in.
 
 For SkyLine, I planned to use Betaflight. It is one of the best-known firmware projects for FPV flight controllers, so it made sense to explore it and see how I could adapt it to my own board.
-
+###November 25, 2026:
 ### My First Attempt with Betaflight
 
 At first, I thought I could get most of the firmware work done before the physical board was ready. I began preparing the configuration for my custom flight controller, looking at the microcontroller, the sensor connections and the communication interfaces.
@@ -215,7 +216,14 @@ At first, I thought I could get most of the firmware work done before the physic
 One thing I found interesting was that firmware is not simply about downloading a program and putting it on a board. The firmware needs to know how the hardware is connected: which pins talk to the gyroscope, which connections the receiver uses, and where everything else is connected. So I had to keep the PCB design open while working on the firmware. A small mismatch between the two could cause problems later.
 
 ![Part of the Betaflight configuration file for SkyLine](images/config_h.png)
+###
+### Back to the Hardware
 
+I decided the best thing to do was to finish the PCB and get the physical flight controller ready first. This meant moving from the software side back to the hardware side of the project.
+
+During this process, the link between the two became much clearer to me. The PCB decides how the components are physically connected, while the firmware decides how the microcontroller talks to them. They can't really be treated as separate parts of the project.
+
+###November 28, 2026:
 ### The Problem I Ran Into
 
 As I continued, I realised there was a limit to what I could do. I could prepare the firmware files on my computer, but I couldn't confirm that anything would actually work without the real flight controller.
@@ -228,6 +236,7 @@ I decided the best thing to do was to finish the PCB and get the physical flight
 
 During this process, the link between the two became much clearer to me. The PCB decides how the components are physically connected, while the firmware decides how the microcontroller talks to them. They can't really be treated as separate parts of the project.
 
+###November 28, 2026:
 ### Preparing for the Physical Build
 
 Next, I started preparing for the assembly of the board. I had to think about the components that would go onto the PCB, their positions and how everything would fit together. Even a well-designed PCB still has to be assembled correctly before it can be tested.
@@ -254,6 +263,7 @@ I then moved over to JLCPCB, the manufacturer I chose for SkyLine, and uploaded 
 
 One thing I learnt is that having a firmware configuration ready does not mean the hardware is ready to run it. I wanted to jump straight into Betaflight, but I needed the physical board to properly test it. Hardware and software development take a lot of back-and-forth. Sometimes you have to go back a stage, make changes and then carry on.
 
+###November 29, 2026:
 ### Where We Are Now
 
 The Gerber files are exported and uploaded to JLCPCB. The next step is to finish the order and wait for the PCB to arrive. Once it does, I can put the components on, connect it to my computer and finally test the firmware on real hardware.
