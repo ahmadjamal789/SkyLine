@@ -22,7 +22,7 @@ CAM,J5,JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal,C160403,1,0.1978,,Includ
 LED,J6,JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal,C160403,1,0.1978,,Included in the LCSC order below
 BUZZER,J7,JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,C160402,1,0.1225,,Included in the LCSC order below
 UART6,J9,JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,C160404,1,0.2167,,Included in the LCSC order below
-SWD,J10,PinHeader_1x05_P1.27mm_Vertical_SMD_Pin1Left,,1,0.00,,"Not assembled: optional SWD header, hand-solder if needed"
+SWD,J10,PinHeader_1x05_P1.27mm_Vertical_SMD_Pin1Left,,1,0.00,,Included in the LCSC order below
 8.2uH,L1,L_Changjiang_FNR5040S,C167966,1,0.1497,,Included in the LCSC order below
 10uH,L2,L_Changjiang_FNR5040S,C167967,1,0.0933,,Included in the LCSC order below
 FCM1608KF-601T03,L3,L0603,C141723,1,0.0109,,Included in the LCSC order below
