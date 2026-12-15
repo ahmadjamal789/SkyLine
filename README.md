@@ -2,7 +2,6 @@
 
 <img width="1568" height="1568" alt="3D_top" src="https://github.com/user-attachments/assets/569587b8-8cfd-4fc4-9e7f-397525c8e12a" />
 
-
 SkyLine is a 4-layer, 30.5 × 30.5 mm flight controller for 5-inch (and similar) FPV quads.
 It runs **Betaflight 2026.6** on an STM32F405, takes **3S–6S** directly, and has its own
 5 V regulator and a switchable 10 V VTX supply on board. I designed it in KiCad from the
@@ -78,7 +77,7 @@ schematic up, as my first complex PCB.
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9fe54517-7c48-4013-8696-3c4c093dfe5c" />
 
-![Block diagram](images/block_diagram.png)
+
 
 The block diagram as text, until the picture is made:
 ```
@@ -102,11 +101,7 @@ The block diagram as text, until the picture is made:
 
 ## 4. Board layout
 
-### Top side
-![Top side 3D](images/3D_top.png)
-
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/8d521026-60aa-41ca-9406-6632d09c0dc7" />
-
 
 The top carries the MCU, gyro, barometer, flash, OSD, both buck regulators, the USB-C port,
 the TVS diode and the crystals. The gyro (U2) has a keep-out area under it on the bottom side,
@@ -115,7 +110,6 @@ so no switching parts sit underneath.
 ### Bottom side
 
 <img width="1366" height="728" alt="image" src="https://github.com/user-attachments/assets/2d5e9943-466d-44c7-b3b7-2aa9017044ff" />
-
 
 All the JST-SH connectors are on the bottom, facing outwards:
 
@@ -127,26 +121,7 @@ All the JST-SH connectors are on the bottom, facing outwards:
 
 The BOOT and RESET buttons and the SWD header (J10) are also on the bottom.
 
-### Angled view
-![Angled 3D view](images/3D_angle.png)
-
-### Copper layers
-| F.Cu (top) | In1.Cu (GND plane) |
-|---|---|
-| ![F.Cu](images/F.Cu.png) | ![In1.Cu](images/In1.Cu.png) |
-| **In2.Cu (signals + GND fill)** | **B.Cu (bottom)** |
-| ![In2.Cu](images/In2.Cu.png) | ![B.Cu](images/B.Cu.png) |
-
 <img width="1366" height="728" alt="image" src="https://github.com/user-attachments/assets/876a05f2-2c35-4184-a7a0-e45016c5795f" />
-
-
----
-
-## 5. Connectors and pinout
-
-
-
-Pin 1 is marked with a triangle on the silkscreen. All connectors are JST-SH 1.0 mm.
 
 ### J1: ESC (8-pin), for 4-in-1 ESCs
 | Pin | Signal | Notes |
@@ -293,8 +268,7 @@ Design choices:
 
 ## 8. PCB design notes
 
-<
-**Stack-up (JLC04161H-7628)**
+
 
 | Layer | Use |
 |---|---|
@@ -365,10 +339,8 @@ SkyLine/
 
 ## 10. Ordering the PCB (JLCPCB)
 
-
 <img width="1365" height="629" alt="image" src="https://github.com/user-attachments/assets/c759cbc9-e1da-4681-875c-fc73575b417d" />
 
-![JLCPCB order settings](images/jlcpcb_order.png)
 
 1. Upload `SkyLine_gerbers_JLCPCB.zip`. JLCPCB should detect **4 layers, 36 × 38 mm**.
 2. Choose these options:
@@ -432,16 +404,6 @@ Then log out and back in. On Windows, run **ImpulseRC Driver Fixer** once with t
 
 <img width="1365" height="653" alt="image" src="https://github.com/user-attachments/assets/18c42960-c7e5-447d-9b53-1e6bcff19109" />
 
-**Rebuild from source:**
-```bash
-git clone --depth 1 --branch 2026.6.2 https://github.com/betaflight/betaflight.git
-```
-```bash
-cd betaflight && make configs && mkdir -p src/config/configs/CUST/SKYLINEF405
-```
-```bash
-cp /path/to/config.h src/config/configs/CUST/SKYLINEF405/ && make arm_sdk_install && make CONFIG=SKYLINEF405
-```
 
 ### Bring-up firmware (to test the hardware)
 `firmware/bringup/` is a small STM32CubeIDE project. It checks the gyro (WHO_AM_I), the flash
