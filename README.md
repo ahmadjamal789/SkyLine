@@ -433,3 +433,6 @@ See its own README.
 | 11 | Gyro direction | nose down / roll right match the 3D model | ☐ |
 | 12 | Battery voltage | matches a multimeter (adjust the scale) | ☐ |
 
+
+AI Disclosure:
+During this project, I used AI to help with debugging KiCad errors and to assist in writing firmware.
