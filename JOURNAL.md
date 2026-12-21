@@ -314,7 +314,7 @@ The next exciting part will be seeing the board come together, connecting it to 
 
 
 
-I  generating the Gerber files from KiCad. These files contain the information a PCB manufacturer needs to produce the board, including the different copper layers, solder mask, silkscreen and board outline.
+I generating the Gerber files from KiCad. These files contain the information a PCB manufacturer needs to produce the board, including the different copper layers, solder mask, silkscreen and board outline.
 
 
 After exporting the files, I moved over to JLCPCB, which is the manufacturer I chose for producing the SkyLine PCB. I uploaded the Gerber files to the platform so that I could view the board and prepare it for ordering.
@@ -341,9 +341,11 @@ There is still a lot to do, especially with assembly and firmware testing, but w
 # December 21, 2026: Made Changes
 <!-- fabricate:entry 7195 -->
 
-So my project was sent back for changes. So I had to make a lot of changes. My board had a lot of issues, like component placements, the placement of the decoupling capacitors. They weren't going to function properly because I they were not placed at the right place. I also did a lot of mistake by putting vias on pads like and also my routing needed a lot of it had a lot of issues.
+   So my project was sent back for changes. So I had to make a lot of changes. My board had a lot of issues, like component placements, the placement of the decoupling capacitors. They weren't going to function properly because I they were not placed at the right place. I also did a lot of mistake by putting vias on pads like and also my routing needed a lot of it had a lot of issues.
 
- So I had to fix my routing, and also I had to change the arrangement of my PCB layout. I had to rearrange everything. So I had to like make the MCU at 0 degrees, unlike as I placed it before. So I was able to fix everything and place everything and make sure it functions. And I also had to check the ERC checker so as to make sure that there are no errors in what I did. I was able to complete the design and fix the problems and also follow the reviewer guidelines. And also my readme had it was AI generated, so I had to rewrite it and edit some part of it.
+   So I had to fix my routing, and also I had to change the arrangement of my PCB layout. I had to rearrange everything. So I had to like make the MCU at 0 degrees, unlike as I placed it before. So I was able to fix everything and place everything and make sure it functions. And I also had to check the ERC checker so as to make sure that there are no errors in what I did. I was able to complete the design and fix the problems and also follow the reviewer guidelines. And also my readme had it was AI generated, so I had to rewrite it and edit some part of it.
+
+ 
 ![](https://fabricate.hackclub-assets.com/9777661ec52df759142d9ee47429e929c43c50f9d5b1aae34292a65d947165dc/image-png/image.png)
 
 ![](https://fabricate.hackclub-assets.com/46dc0416dcd0a19d4511e08a41a99c6d010696e8990fd757ff1c8964128b774c/image-png/image.png)
