@@ -3,15 +3,14 @@ title: "SkyLine"
 github: "https://github.com/ahmadjamal789/SkyLine"
 description: "SkyLink is a 4-layer flight controller for FPV drones and multirotors with an ExpressLRS (ELRS) 2.4 GHz receiver built onto the board. Normally the receiver is a separate module wired to the flight controller. SkyLink puts the radio, the flight computer and the power system on one 30.5 × 30.5 mm board, which saves weight, wiring and failure points.\n\nThe project builds on an earlier flight controller design and adds RF circuit design and controlled-impedance layout, which are new skills for this series."
 created_at: "2026-11-19"
-total_time: "35h 24m"
+total_time: "43h 24m"
 ---
 
 # November 25, 2026: Hunting for components
 <!-- fabricate:entry 3905 -->
 
 I'm building SkyLine, my own flight controller for a 5-inch FPV freestyle quad. It's 
-built around an STM32F405 and runs on a 3S–6S battery. This first entry covers the part nobody
-shows on YouTube: deciding what goes on the board and actually finding every part online.
+built around an STM32F405 and runs on a 3S–6S battery.
  
 
 
@@ -20,7 +19,7 @@ shows on YouTube: deciding what goes on the board and actually finding every par
 
 
 This is the second flight controller I am building. 
-I wanted to know more and add more features. I started by learning more about what a flight controller does: it reads the gyro thousands of times a second, runs PID loops, takes stick commands from the receiver, and tells four ESCs how fast to spin the motors. Then I asked myself which of those parts I could design.
+It reads the gyro thousands of times a second, runs PID loops, takes stick commands from the receiver, and tells four ESCs how fast to spin the motors. Then I asked myself which of those parts I could design.
 
 Two early decisions:
 • The ESC stays separate. Most FPV builds stack the FC on top of a 4-in-1 ESC. Putting 4 × 40 A of motor drivers on my first board was too much, so my FC talks to a commercial ESC through one 8-pin cable.
@@ -338,3 +337,20 @@ The next major milestone is getting the physical PCB delivered. I'm looking forw
 There is still a lot to do, especially with assembly and firmware testing, but we're getting there, one step at a time!
 
 **Total time spent: 3h 30m**
+
+# December 21, 2026: Made Changes
+<!-- fabricate:entry 7195 -->
+
+So my project was sent back for changes. So I had to make a lot of changes. My board had a lot of issues, like component placements, the placement of the decoupling capacitors. They weren't going to function properly because I they were not placed at the right place. I also did a lot of mistake by putting vias on pads like and also my routing needed a lot of it had a lot of issues.
+
+ So I had to fix my routing, and also I had to change the arrangement of my PCB layout. I had to rearrange everything. So I had to like make the MCU at 0 degrees, unlike as I placed it before. So I was able to fix everything and place everything and make sure it functions. And I also had to check the ERC checker so as to make sure that there are no errors in what I did. I was able to complete the design and fix the problems and also follow the reviewer guidelines. And also my readme had it was AI generated, so I had to rewrite it and edit some part of it.
+![](https://fabricate.hackclub-assets.com/9777661ec52df759142d9ee47429e929c43c50f9d5b1aae34292a65d947165dc/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/46dc0416dcd0a19d4511e08a41a99c6d010696e8990fd757ff1c8964128b774c/image-png/image.png)
+
+
+
+And then I went to JLCPCB. To upload the new design.
+![](https://fabricate.hackclub-assets.com/7223e6178cf1b42ec80f85929ccd91157d3aa57078c86bcbe508f6286555571b/image-png/image.png)
+
+**Total time spent: 8h**
