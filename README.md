@@ -1,6 +1,7 @@
 # SkyLine F405: 40×36mm FPV Flight Controller
 
-<img width="1568" height="1568" alt="3D_top" src="https://github.com/user-attachments/assets/569587b8-8cfd-4fc4-9e7f-397525c8e12a" />
+<img width="574" height="598" alt="image" src="https://github.com/user-attachments/assets/24dedf9f-23bd-4c55-a75e-83f2a4adca53" />
+
 
 SkyLine is a 4-layer, 30.5 × 30.5 mm flight controller for 5-inch (and similar) FPV quads.
 It runs **Betaflight 2026.6** on an STM32F405, takes **3S–6S** directly, and has its own
@@ -12,27 +13,9 @@ schematic up, as my first complex PCB.
 
 ---
 
-## Contents
-1. [Features](#1-features)
-2. [Specifications](#2-specifications)
-3. [Block diagram](#3-block-diagram)
-4. [Board layout](#4-board-layout)
-5. [Connectors and pinout](#5-connectors-and-pinout)
-6. [MCU pin map](#6-mcu-pin-map)
-7. [Power system](#7-power-system)
-8. [PCB design notes](#8-pcb-design-notes)
-9. [Repository layout](#9-repository-layout)
-10. [Ordering the PCB (JLCPCB)](#10-ordering-the-pcb-jlcpcb)
-11. [Firmware](#11-firmware)
-12. [First power-up and testing](#12-first-power-up-and-testing)
-13. [Wiring a quad](#13-wiring-a-quad)
-14. [Known limitations and to-do](#14-known-limitations-and-to-do)
-15. [Revision history](#15-revision-history)
-16. [Credits and licence](#16-credits-and-licence)
-
 ---
 
-## 1. Features
+##  Features
 - **STM32F405RGT6** at 168 MHz (25 MHz crystal), 1 MB flash
 - **ICM-42688-P** gyro/accelerometer on SPI1, with its own low-noise 3.3 V LDO (LP5907)
 - **BMP580** barometer (I2C1)
@@ -49,7 +32,7 @@ schematic up, as my first complex PCB.
 
 ---
 
-## 2. Specifications
+##  Specifications
 
 | Item | Value |
 |---|---|
@@ -72,14 +55,12 @@ schematic up, as my first complex PCB.
 
 ---
 
-## 3. Block diagram
+##  Block diagram
 
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9fe54517-7c48-4013-8696-3c4c093dfe5c" />
+<img width="483" height="503" alt="image" src="https://github.com/user-attachments/assets/72123259-c86c-468f-a4f2-87d89b79281d" />
 
 
-
-The block diagram as text, until the picture is made:
 ```
  Battery 3S–6S ──┬── TVS (D3)
      (J1)        ├── LMR33630 (U7) ──── 5V ──┬── AP2112K (U8) ── 3.3V ── MCU, flash, baro, OSD logic
@@ -99,9 +80,8 @@ The block diagram as text, until the picture is made:
 
 ---
 
-## 4. Board layout
-
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/8d521026-60aa-41ca-9406-6632d09c0dc7" />
+##  Board layout
+<img width="483" height="503" alt="image" src="https://github.com/user-attachments/assets/b0686c6d-60f8-4d8e-9210-381c82b25c2c" />
 
 The top carries the MCU, gyro, barometer, flash, OSD, both buck regulators, the USB-C port,
 the TVS diode and the crystals. The gyro (U2) has a keep-out area under it on the bottom side,
@@ -135,8 +115,8 @@ The BOOT and RESET buttons and the SWD header (J10) are also on the bottom.
 | 7 | M3 | PB0 |
 | 8 | M4 | PB1 |
 
-> ⚠️ Check that your ESC's 8-pin cable has the **same order**. Many ESCs use a different one.
-> Re-pin the cable if needed. Never trust the colours.
+
+<img width="483" height="228" alt="Screenshot from 2026-11-25 11-51-01" src="https://github.com/user-attachments/assets/6bd8e79a-f841-4243-9200-65983799a40a" />
 
 ### J2: Receiver (4-pin)
 | Pin | Signal | Connect to receiver |
@@ -164,9 +144,7 @@ The BOOT and RESET buttons and the SWD header (J10) are also on the bottom.
 | 3 | Video out (from OSD) |
 | 4 | UART4 TX (PA0): SmartAudio / Tramp |
 | 5 | UART4 RX (PA1) |
-
-> ⚠️ 10 V: only connect a VTX rated for 7–12 V (or wider) input here.
-
+ 
 ### J5: Camera (3-pin)
 | Pin | Signal |
 |---|---|
@@ -211,9 +189,11 @@ The BOOT and RESET buttons and the SWD header (J10) are also on the bottom.
 | SW2 | BOOT: hold while plugging USB in to enter DFU mode |
 | D2 (blue) | status LED (PC4) |
 
+<img width="482" height="386" alt="Screenshot from 2026-11-25 11-51-20" src="https://github.com/user-attachments/assets/596a80a6-eb93-434a-82ba-2e8ba088abd3" />
+
 ---
 
-## 6. MCU pin map
+## MCU pin map
 
 | Pin | Function | Peripheral | Goes to |
 |---|---|---|---|
@@ -241,9 +221,11 @@ The BOOT and RESET buttons and the SWD header (J10) are also on the bottom.
 | PA13 / PA14 | SWDIO / SWCLK | SWD | J10 |
 | BOOT0 | boot select | – | SW2, 10k pull-down |
 
+<img width="386" height="532" alt="Screenshot from 2026-11-25 11-46-57" src="https://github.com/user-attachments/assets/eef83015-e873-45be-a6e7-934a46e41a77" />
+
 ---
 
-## 7. Power system
+##  Power system
 
 <img width="880" height="589" alt="Screenshot from 2026-11-25 11-46-02" src="https://github.com/user-attachments/assets/1f38ecc0-45d4-453a-b15a-5e0dccda428a" />
 
@@ -256,6 +238,14 @@ The BOOT and RESET buttons and the SWD header (J10) are also on the bottom.
 | 3.3V | U8 AP2112K | MCU, flash, baro, OSD logic |
 | 3.3VA | U1 LP5907 | gyro only |
 
+
+<img width="285" height="270" alt="Screenshot from 2026-11-25 11-49-41" src="https://github.com/user-attachments/assets/39ceefbf-4845-4887-b931-c0a708492e4a" />
+
+<img width="482" height="234" alt="Screenshot from 2026-11-25 11-50-17" src="https://github.com/user-attachments/assets/08bcfae1-5534-49cf-ba58-f1bf39bf22eb" />
+
+<img width="489" height="329" alt="Screenshot from 2026-11-25 11-50-02" src="https://github.com/user-attachments/assets/58450ca0-3440-4469-bc10-942db07fd099" />
+
+
 Design choices:
 - **LMR33630:** 36 V input, so 6S (25.2 V full) has margin. Its 400 kHz switching is easy
   to lay out well.
@@ -266,9 +256,9 @@ Design choices:
 
 ---
 
-## 8. PCB design notes
 
 
+<img width="633" height="210" alt="image" src="https://github.com/user-attachments/assets/4f3771b0-ff68-4fb4-8c36-3bd6e1acdea6" />
 
 | Layer | Use |
 |---|---|
@@ -311,7 +301,7 @@ Design choices:
 
 ---
 
-## 9. Repository layout
+##  Repository layout
 ```
 SkyLine/
 ├── README.md                  ← this file
@@ -337,10 +327,10 @@ SkyLine/
 
 ---
 
-## 10. Ordering the PCB (JLCPCB)
+##  Ordering the PCB (JLCPCB)
 
-<img width="1365" height="629" alt="image" src="https://github.com/user-attachments/assets/c759cbc9-e1da-4681-875c-fc73575b417d" />
 
+<img width="907" height="152" alt="image" src="https://github.com/user-attachments/assets/3391abf8-6bb3-40e7-b59c-729b20f57378" />
 
 1. Upload `SkyLine_gerbers_JLCPCB.zip`. JLCPCB should detect **4 layers, 36 × 38 mm**.
 2. Choose these options:
@@ -368,9 +358,9 @@ Then **Generate Drill Files**: Excellon, mm, PTH/NPTH separate, alternate oval m
 
 ---
 
-## 11. Firmware
+## Firmware
 
-### Betaflight (to fly)
+### Betaflight
 - Target: `SKYLINEF405`, Betaflight **2026.6.2** (the first version with BMP580 support).
 - Files in `firmware/betaflight/`:
 
@@ -413,25 +403,7 @@ See its own README.
 
 ---
 
-## 12. First power-up and testing
-
-> ⚠️ **Props off for every test.** Use a smoke stopper or a current-limited bench supply for
-> the first battery power-up.
-
-| # | Test | Expected | Result |
-|---|---|---|---|
-| 1 | Resistance VBAT→GND and 5V→GND (no power) | not a short (> 1 kΩ) | ☐ |
-| 2 | USB only, BOOT held | `lsusb` / Device Manager shows "STM Device in DFU Mode" | ☐ |
-| 3 | Flash Betaflight, connect | Setup tab opens, 3D model moves | ☐ |
-| 4 | CLI `status` | `GYRO=ICM42688P`, `BARO=BMP580`, CPU 168 MHz | ☐ |
-| 5 | Blackbox tab | "Onboard flash 16 MB" | ☐ |
-| 6 | Battery via smoke stopper | 5V rail 4.9–5.1 V, 3.3V rail 3.25–3.35 V | ☐ |
-| 7 | VTX pad (J4 pin 1) | ~10 V; 0 V when the USER1 switch is on | ☐ |
-| 8 | OSD | text shows in the goggles / on screen | ☐ |
-| 9 | Receiver | sticks move in the Receiver tab | ☐ |
-| 10 | Motors tab (props off) | each motor spins in the right position and direction | ☐ |
-| 11 | Gyro direction | nose down / roll right match the 3D model | ☐ |
-| 12 | Battery voltage | matches a multimeter (adjust the scale) | ☐ |
+I haven't gotten the PCB or any of the components yet which also means I haven't tested the flight controller yet.
 
 
 AI Disclosure:
